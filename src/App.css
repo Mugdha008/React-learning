@@ -1,0 +1,74 @@
+/* Center everything on the screen */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f7f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Wrapper card for your input, button, and text layout */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Style the text input box */
+input[type="text"] {
+  width: 250px;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* Change input border color when focused */
+input[type="text"]:focus {
+  border-color: #3b82f6;
+}
+
+/* Style the submit button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* Make button slightly darker when hovering */
+button:hover {
+  background-color: #2563eb;
+}
+
+/* Style the output H1 heading text */
+h1 {
+  margin-top: 10px;
+  color: #1e293b;
+  font-size: 24px;
+  text-align: center;
+  word-break: break-all;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Smooth fade-in effect for the text */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
